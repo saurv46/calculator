@@ -1,0 +1,14 @@
+{
+    "name": "saurav46/calculator",
+    "description": "A simple PHP calculator library",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Saurav46\\Calculator\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.2"
+    }
+}
